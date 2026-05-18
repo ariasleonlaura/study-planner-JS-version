@@ -1,84 +1,186 @@
-.header{
-    text-align: center;
-    padding: 2px;
-    color: aliceblue;
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-body{
-    font-family: sans-serif;
-    
-    background: radial-gradient(rgb(70, 121, 133), rgba(155, 130, 231, 0.447))
-}
-input[type="checkbox"],
-label {
-  cursor: pointer;
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: #acc7f1;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #1f2937;
 }
 
+/* HEADER */
+.header {
+  text-align: center;
+  padding: 2rem 1rem 1rem;
+}
+
+.header h1 {
+  font-size: 2rem;
+  color: #0f172a;
+}
+
+.header p {
+  color: #64748b;
+}
+
+/* MAIN CARD */
 .main {
-  max-width: 500px;
-  margin: 2rem auto;
+  width: 100%;
+  max-width: 540px;
   padding: 1rem;
 }
 
 .section {
-  background: white;
-  border-radius: 15px;
+  background: #ffffff;
+  border-radius: 16px;
   padding: 1.5rem;
-  box-shadow: 0 15px 30px rgba(0,0,0,0.1);
-}
-.hoy{
-    display: flex;
-    justify-content: start;
-}
-.objetivos{
-    display:flex;
-    justify-content:flex-start;
-}
-.footer{
-    display: flex;
-    justify-content: center;
-    padding: 10px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
 }
 
+/* TITULO */
+.section-title {
+  font-size: 1.4rem;
+  margin-bottom: 0.25rem;
+  color: #0f172a;
+}
+
+/* SUBTITULO */
+.subtitle {
+  color: #64748b;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+/* FORM */
+form {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 0.7rem 0.8rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  outline: none;
+  background: #f8fafc;
+  transition: 0.2s ease;
+}
+
+input[type="text"]:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+  background: #fff;
+}
+
+/* BOTONES BASE */
 button {
-  background: linear-gradient(45deg, #ff7e5f, #feb47b);
+  padding: 0.7rem 0.9rem;
   border: none;
-  padding: 6px 12px;
-  color: white;
+  border-radius: 10px;
   cursor: pointer;
-  transition: background 0.4s ease;
+  font-weight: 500;
+  transition: all 0.2s ease;
 }
 
-button:hover {
-  background: linear-gradient(45deg, #6a11cb, #2575fc);
+/* BOTÓN AÑADIR*/
+form button {
+  background: #2563eb;
+  color: white;
 }
+
+form button:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+/* BOTONES ACCIONES (ELIMINAR) */
+.acciones {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.acciones button {
+  flex: 1;
+  background: #334155;
+  color: #ffffff;
+  border: 1px solid #334155;
+}
+
+.acciones button:hover {
+  background: #1e293b;
+  border-color: #1e293b;
+  transform: translateY(-1px);
+}
+
+/* LISTA */
+.list {
+  list-style: none;
+  margin-top: 1rem;
+}
+
+/* ITEM */
+.list li {
+  padding: 0.9rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  margin-bottom: 0.6rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  transition: 0.2s ease;
+}
+
+.list li:hover {
+  border-color: #cbd5e1;
+  background: #f8fafc;
+}
+
+/* LABEL */
+.list label {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+/* CHECKBOX */
+input[type="checkbox"] {
+  accent-color: #7065e9;
+  cursor: pointer;
+}
+
+/* COMPLETADO */
+.completed {
+  text-decoration: line-through;
+  color: #94a3b8;
+}
+
+/* FOOTER */
+.footer {
+  margin-top: auto;
+  padding: 1rem;
+  color: #64748b;
+  font-size: 0.85rem;
+}
+
+/* RESPONSIVE */
 @media (max-width: 480px) {
-form{
-    display: flex;
+  form {
     flex-direction: column;
-    gap: 0.5rem;
-}
- input[type="text"] {
-    width: 100%;
   }
-form button{
-    width: 100%;
-} 
-.acciones{
-    display: flex;
+
+  .acciones {
     flex-direction: column;
-    gap: 0.5rem;
-}
-.acciones button{
-    width: 100%;
-}
-
-.main{
-    margin: 1rem;
-}
-.list li{
-    padding: 12px;
-}
-
-
+  }
 }

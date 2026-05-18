@@ -1,61 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <link rel="stylesheet" href="css/styles.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>StudyPlanner</title>
 </head>
+
 <body>
     <header class="header">
         <h1>📚Study Planner</h1>
         <p>Organiza tus sesiones de estudio</p>
     </header>
+
     <main class="main">
-        <section class="section">
-            <div class="hoy">
-                <h2>Hoy</h2>
-            </div>
-            <div><span class="objetivos">3 objetivos</span></div>
-            <form>
-                <label for="Anyadir"></label>
-                <input type="text" id="Anyadir" name="task" placeholder="Escribe tus objetivos">
-                <button type="button">Añadir</button>
-            </form>
-            <ul class="list">
-                <li>
-                    <div>HTML</div>
-                    <label>
-                        <input type="checkbox">
-                        Practicar etiquetas semanticas
-                    </label>
-                </li>
-                <li>
-                    <div>CSS</div>
-                    <label>
-                        <input type="checkbox">
-                        Practicar Flexbox
-                    </label>
-                </li>
-                <li>
-                    <div>Proyecto</div>
-                    <label>
-                        <input type="checkbox" checked>
-                       Acabar prueba tecnica HTML y CSS
-                    </label>
-                </li>
-            </ul>
-                <br><br>
-                <div class="acciones">
-                <button type="button">Eliminar tareas completadas</button>
-                <button type="button">Eliminar todas las tareas</button>
+        <section class="planner">
+            <h2 class="section-title">Hoy</h2>
+            <p class="subtitle">Objetivos</p>
+
+            <section class="form-section">
+                <form class="objective-form">
+                    <label for="objective-input">Nuevo objetivo</label>
+                    <input type="text" id="objective-input" name="objective" placeholder="Escribe tu objetivo">
+                    <button type="submut">Añadir</button>
+                    <ul class="list" id="lista"></ul>
+                </form>
+            </section>
+            <section class="objectives-section">
+                <ul class="list" id="objective-list"></ul>
+            </section>
+            <section class="actions-section">
+                <div class="actions">
+                    <button type="button" id="delete-completed">Eliminar tareas completadas</button>
+                    <button type="button" id="delete-all">Eliminar todas las tareas</button>
                 </div>
-                <br><br>
-                
+            </section>
         </section>
-    </main>        
+    </main>
     <footer class="footer">
-        <p>Prueba tecnica HTML y CSS HackABoss</p>
+        <p>Prueba tecnica HTML, CSS y JavaScript HackABoss</p>
     </footer>
+    <script src="/study-planner/js/app.js"></script>
 </body>
+
 </html>
